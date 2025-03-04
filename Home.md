@@ -44,7 +44,7 @@ O **Gerador Automático de Apresentações** é um script Python que converte ar
 1. Clone o repositório:
    ```bash
    git clone https://github.com/quietbytesilence/criador-de-slides.git
-   cd gerador-apresentacoes
+   cd criador-de-slides
    ```
 
 2. Instale as dependências:
