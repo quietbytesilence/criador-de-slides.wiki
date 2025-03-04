@@ -197,5 +197,5 @@ Sim, o script funciona em qualquer sistema operacional com Python e LibreOffice 
 
 ## Licença
 
-Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](https://github.com/quietbytesilence/criador-de-slides/blob/main/LICENSE) para mais detalhes.
 
