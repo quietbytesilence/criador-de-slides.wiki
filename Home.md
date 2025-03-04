@@ -67,7 +67,7 @@ O **Gerador Automático de Apresentações** é um script Python que converte ar
 Cada arquivo de texto (`*.txt`) deve seguir o formato abaixo:
 - A primeira linha de cada bloco é o **título do slide**.
 - As linhas seguintes são o **corpo do slide**.
-- Blocos são separados por duas quebras de linha (`\n\n`).
+- Blocos são separados por duas quebras de linha (`\n\n`). _Dois "Enter's"_
 
 Exemplo (`exemplo.txt`):
 ```
@@ -75,8 +75,14 @@ Título do Slide 1
 Este é o conteúdo do primeiro slide.
 Pode ter múltiplas linhas.
 
+
 Título do Slide 2
 Aqui está o conteúdo do segundo slide.
+Você pode por qualquer conteúdo UTF-8.
+Tome cuidado com linhas demasiadamente longas, seu texto será truncado!
+o ideal é 70 caracteres, a linha abaixo é exatamente isso.
+=====================================================================|
+Use como molde quando escrever.
 ```
 
 ### Executando o Script
