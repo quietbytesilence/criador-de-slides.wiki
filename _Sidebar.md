@@ -29,4 +29,4 @@ Um script Python para converter arquivos de texto em apresentações PPTX e PDF.
 ---
 
 #### 📄 **Licença**
-- [MIT License](/LICENSE)
+- [MIT License](https://github.com/quietbytesilence/criador-de-slides/blob/main/LICENSE)
